@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Offgrid Arcade — Rule Tests</title>
+  <style>
+    body { margin: 0; padding: 28px; background: #0b0d12; color: #f4f6f1; font: 15px/1.5 Consolas, "Courier New", monospace; }
+    h1 { margin: 0 0 14px; font: 800 26px Bahnschrift, "Segoe UI", sans-serif; letter-spacing: -0.02em; }
+    #summary { display: inline-block; margin-bottom: 14px; padding: 7px 12px; border-radius: 999px; background: #1b202c; color: #d4ff3f; font-weight: 700; }
+    #summary.failed { background: #3a1622; color: #ffb4a8; }
+    #out { margin: 0; white-space: pre-wrap; word-break: break-word; color: #98a2b1; }
+    .pass { color: #a7f36b; }
+    .fail { color: #ff8a6b; }
+  </style>
+</head>
+<body>
+  <h1>Offgrid Arcade — Rule Tests</h1>
+  <div id="summary" data-status="pending">Running…</div>
+  <pre id="out"></pre>
+  <script src="../js/core.js"></script>
+  <script src="selftest.js"></script>
+  <script>
+    (function () {
+      var report = window.runCoreTests();
+      var summary = document.getElementById('summary');
+      var out = document.getElementById('out');
+      summary.textContent = report.passed + ' / ' + report.total + ' assertions passed';
+      summary.classList.toggle('failed', report.failed > 0);
+      summary.dataset.status = report.failed ? 'failed' : 'passed';
+      document.title = (report.failed ? 'FAIL ' : 'PASS ') + report.passed + '/' + report.total;
+      var lines = report.results.map(function (r) {
+        return (r.pass ? 'PASS ' : 'FAIL ') + r.name;
+      });
+      lines.push('');
+      lines.push('RESULT_JSON=' + JSON.stringify({ total: report.total, passed: report.passed, failed: report.failed }));
+      out.textContent = lines.join('\n');
+      window.__selftest = report;
+    })();
+  </script>
+</body>
+</html>

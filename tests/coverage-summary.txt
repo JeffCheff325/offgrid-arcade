@@ -1,0 +1,88 @@
+Offgrid Arcade — Test & Coverage Summary (manual snapshot)
+==========================================================
+Snapshot source: tests/artifacts/test-report.json from the latest full run
+Run window:      2027-01-01 17:12:25 → 17:14:10 UTC (total 105.71 s)
+Command:         powershell -ExecutionPolicy Bypass -File tests\run-tests.ps1
+Browser:         Chrome Headless Shell 154.0.8037.92 (CDP, file:// page)
+Note:            This file is maintained manually; the runner does not regenerate it.
+
+Results
+-------
+Pure rule assertions (tests/selftest.js): 316/316 passed
+Browser smoke tests (tests/e2e.js):        248/248 passed
+Reload / persistence checks:                6/6 passed
+Runtime exceptions / console errors:        0
+Report passed flag:                         true
+
+Timings (ms, from report.timings)
+---------------------------------
+startup 3532 | rules 2343 | e2e 92521 | coverage 5365 | persistence 1860 | total 105705
+
+JavaScript line coverage (product scripts only, tests excluded)
+--------------------------------------------------------------
+js/core.js       1012/1019   99.3%
+js/catalog.js     474/474   100.0%
+js/games.js      9204/10958  84.0%
+js/app.js         354/410    86.3%
+Overall         11044/12861  85.9%
+
+Method
+------
+Coverage is collected with Profiler.startPreciseCoverage (callCount + detailed)
+while the rule assertions, browser smoke tests and persistence checks run.
+Lines are counted from source text: blank lines, comment-only lines and
+punctuation-only closing lines are skipped; a line counts as covered when the
+innermost execution range at its first code token has count > 0. This is a
+line-coverage approximation, not a statement/branch coverage report.
+
+What the browser tests exercise
+-------------------------------
+- Library: 41 cards (40 original games + Eaglercraft client) + inline SVG covers,
+  result counts, 7 filter chips, search, category/favorites filters.
+- Eaglercraft: real bundled 1.8.8 client mounts in a same-origin iframe
+  (`eaglercraft/eaglercraft-1.8.8.html`), polite boot status note, iframe error
+  fallback message, Reload client control clears error state and keeps the embed
+  mounted, Open full tab link, Voxel Craft 3D fallback opens in the same tab,
+  three official eaglercraft.com links open in a new tab with
+  noopener/noreferrer, NOTICE attribution, hero opens Eaglercraft, no error
+  overlay. Slow-boot hint appears only when no canvas is present and clears on
+  a 1.2 s poll once the client canvas exists; timers are cleaned up on destroy.
+  The automated file:// run checks the embed mount/loader states rather than
+  waiting for the 34 MB client to finish booting; real-time HTTP boot to canvas
+  was verified separately.
+- Search: title match, multi-word tag match, empty state, clear, "/" shortcut.
+- Filters + nav: category chips, Favorites empty state, All reset, Arcade nav.
+- Favorites: heart toggle, localStorage persistence, count, Favorites filter.
+- Player: Surprise me, back button closes and clears hash, browser Back closes
+  the open game, Escape close, invalid/valid hash deep links, unknown hash while
+  a game is open closes the old game, fullscreen/theater toggle, focus and cleanup.
+- Every game: opens with correct title, renders, accepts keyboard/pointer input,
+  animates, and for 2048/Snake/Breakout/Flappy/Sky Hopper/Block Drop/Minesweeper/
+  Connect Four/Tic-Tac-Toe/Memory/Star Blaster/Neon Pong/Dino Dash/Lights Out/
+  Sudoku/Word Guess/Checkers/Tower Stack/Hoop Shot/Hop Road/Chess/Voxel Craft 3D/
+  Klondike Solitaire/Bubble Shooter/Turbo Racer/Maze Muncher/Bomber Blitz/
+  Blob Arena/Fruit Frenzy/Cave Chopper/Air Hockey/Castle Guard exercises core
+  moves plus overlay/restart paths where reachable in smoke time.
+- Voxel Craft 3D: places/mines blocks through the WebGL HUD, switches all nine
+  hotbar slots, saves best and world edits to localStorage, toggles fly mode
+  with a Space double-tap, walks/jumps, holds the touch movement pad (pointer-id
+  tracked per direction so multi-touch releases stay accurate), and New world
+  clears edits and resets counters.
+- Block Drop: hard drop, rotate/shift, touch swipe-down hard drop (pointer
+  capture loss cancels the gesture), best score saved and shown in the player
+  footer, stacked-out overlay restart.
+- Sudoku: selection, number pad, erase, keyboard digits, pressing the same
+  digit again keeps the entry (no accidental erase), arrow navigation, new puzzle.
+- Checkers: selection/legal targets, CPU reply, restart, plus pure-rule tests for
+  mandatory captures, double jumps, branching chains, king multi-jumps, promotion
+  stopping a chain, CPU promotion, no backward man captures and minimax choice.
+- The eight new originals check jumping/steering/lane switches/hill hops, drift
+  handbrake + touch DRIFT button, balloon dart popping, Elemental Temple
+  arrow/D-pad/switch/swipe/restart plus solving all three rooms to the win
+  overlay and Play again, Block Burst placement/tray selection/keyboard cursor +
+  Enter verifying the saved best actually rises (not just a canvas repaint), and
+  best-score saves across the new games.
+- Player/hash edge: unknown `#play/<id>` while a game is open closes the old
+  game instead of leaving it mounted under an invalid URL.
+- Reload: 41 cards, favorite survives, Block Drop best score survives,
+  deep link opens, Escape closes.

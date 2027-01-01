@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07080b">
+  <meta name="description" content="40 original offline browser games plus the bundled EaglercraftX 1.8.8 client. Play 2048, Chess, Voxel Craft 3D and more — no sign-up, no installs.">
+  <title>Offgrid Arcade — Unblocked Games, Zero Installs</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://jeffcheff325.github.io/offgrid-arcade/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Offgrid Arcade — Unblocked Games, Zero Installs">
+  <meta property="og:description" content="40 original offline browser games plus the bundled EaglercraftX 1.8.8 client. No sign-up, no installs.">
+  <meta property="og:url" content="https://jeffcheff325.github.io/offgrid-arcade/">
+  <meta property="og:image" content="https://jeffcheff325.github.io/offgrid-arcade/assets/icon.svg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Offgrid Arcade — Unblocked Games, Zero Installs">
+  <meta name="twitter:description" content="40 original offline browser games plus the bundled EaglercraftX 1.8.8 client. No sign-up, no installs.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#library">Skip to games</a>
+
+  <div class="top-strip" aria-hidden="true">
+    <div class="top-strip-track">
+      <span>No installs</span><i>✦</i><span>No sign-up</span><i>✦</i><span>41 games ready</span><i>✦</i><span>Touch + keyboard</span><i>✦</i><span>Scores saved locally</span><i>✦</i>
+      <span>No installs</span><i>✦</i><span>No sign-up</span><i>✦</i><span>41 games ready</span><i>✦</i><span>Touch + keyboard</span><i>✦</i><span>Scores saved locally</span><i>✦</i>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Offgrid Arcade home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" focusable="false"><rect width="32" height="32" rx="9" fill="#d4ff3f"/><path d="M12.8 10.1v11.8a.9.9 0 0 0 1.4.8l9.3-5.9a.9.9 0 0 0 0-1.6l-9.3-5.9a.9.9 0 0 0-1.4.8Z" fill="#07080b"/></svg>
+        </span>
+        <span class="brand-word">Offgrid<sup>Arcade</sup></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#library" data-nav-cat="all" class="is-active">Library</a>
+        <a href="#library" data-nav-cat="Arcade">Arcade</a>
+        <a href="#library" data-nav-cat="Puzzle">Puzzle</a>
+        <a href="#library" data-nav-cat="Board">Board</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-browse" href="#library">Browse</a>
+        <button class="random-btn" id="random-btn" type="button" aria-label="Surprise me" title="Surprise me">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 4 3 3-3 3"/><path d="M3 7h4.5c2 0 3.6 1 4.7 2.8l3.6 5.4c1.1 1.8 2.7 2.8 4.7 2.8H21"/><path d="m18 14 3 3-3 3"/><path d="M3 17h4.5c1.2 0 2.2-.4 3-1.1"/><path d="M13.5 8.1C14.3 7.4 15.3 7 16.5 7H21"/></svg>
+          <span>Surprise me</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="live-dot" aria-hidden="true"></span> 41 games · zero installs</span>
+        <h1 id="hero-title">Boredom,<br><span class="highlight">unblocked<svg class="squiggle" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13C58 2 112 19 172 10 220 3 266 5 296 12" fill="none" stroke="#ff6b4a" stroke-width="6" stroke-linecap="round"/></svg></span></h1>
+        <p class="hero-lead">Play the real EaglercraftX 1.8.8 inside this page from a bundled copy hosted right here — no access to eaglercraft.com needed — alongside 40 original games including Cube Dash, Doodle Ascent, Rail Rush, Moto Hill, Drift Circuit, Balloon Defense, Elemental Temple, Block Burst and our original Voxel Craft 3D sandbox. No installs, no sign-up, no waiting for the bell.</p>
+        <div class="hero-cta">
+          <a class="btn btn-eagler" href="#play/eaglercraft">Play Eaglercraft 1.8.8 <span aria-hidden="true">▶</span></a>
+          <button class="btn btn-primary" id="hero-random" type="button">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.54.84l10.3-6.86a1 1 0 0 0 0-1.68L9.54 4.3A1 1 0 0 0 8 5.14Z"/></svg>
+            Play something random
+          </button>
+          <a class="btn btn-ghost" href="#library">Browse the library <span aria-hidden="true">↓</span></a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>41</dt><dd>games, all playable</dd></div>
+          <div><dt>0</dt><dd>installs needed</dd></div>
+          <div><dt>100%</dt><dd>free, forever</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <button class="feature-card" type="button" data-play="merge2048" aria-label="Play featured game 2048">
+          <span class="feature-art" aria-hidden="true">
+            <span class="big-tile t-2">2</span>
+            <span class="big-tile t-4">4</span>
+            <span class="big-tile t-8">8</span>
+            <span class="big-tile t-16">16</span>
+            <span class="goal-pill">Goal · 2048</span>
+          </span>
+          <span class="feature-body">
+            <span class="feature-kicker">Featured game</span>
+            <span class="feature-row">
+              <span class="feature-title">2048</span>
+              <span class="feature-play">Play now <span aria-hidden="true">▶</span></span>
+            </span>
+            <span class="feature-desc">Slide, merge and chase that sweet 2048 tile.</span>
+          </span>
+        </button>
+
+        <div class="float-chip float-chip-a" aria-hidden="true">
+          <span class="chip-icon">⚡</span>
+          <span><b>Instant play</b><small>loads in a blink</small></span>
+        </div>
+        <div class="float-chip float-chip-b" aria-hidden="true">
+          <span class="chip-icon">📱</span>
+          <span><b>Touch ready</b><small>phone, tablet, laptop</small></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Arcade</span><b>✦</b><span>Puzzle</span><b>✦</b><span>Action</span><b>✦</b><span>Board</span><b>✦</b><span>Brain</span><b>✦</b><span>41 games</span><b>✦</b>
+        <span>Arcade</span><b>✦</b><span>Puzzle</span><b>✦</b><span>Action</span><b>✦</b><span>Board</span><b>✦</b><span>Brain</span><b>✦</b><span>41 games</span><b>✦</b>
+      </div>
+    </div>
+
+    <section class="library container" id="library" aria-labelledby="library-title">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">The library</span>
+          <h2 id="library-title">Find your next <em>obsession.</em></h2>
+        </div>
+        <span class="result-count" id="result-count" aria-live="polite">41 of 41 games</span>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" id="filters" role="group" aria-label="Filter games by category"></div>
+        <label class="search-box" for="game-search">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+          <input id="game-search" type="search" placeholder="Search games…" autocomplete="off" spellcheck="false" aria-label="Search games">
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+      </div>
+
+      <div class="game-grid" id="game-grid"></div>
+
+      <div class="empty-state" id="empty-state" hidden>
+        <span class="empty-icon" aria-hidden="true">🎮</span>
+        <h3 id="empty-title">No games found</h3>
+        <p id="empty-copy">Try a different search or category.</p>
+        <button class="btn btn-primary btn-sm" id="clear-filters" type="button">Show all games</button>
+      </div>
+    </section>
+
+    <section class="features container" aria-label="Why Offgrid">
+      <div class="feature-grid">
+        <article class="feature-card-info accent-lime">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg>
+          </span>
+          <h3>Zero friction</h3>
+          <p>Every game opens in one tap. No account, no install, no pop-up maze between you and the fun.</p>
+        </article>
+        <article class="feature-card-info accent-coral">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="16" height="12" rx="2"/><path d="M6 20h8M10 16v4"/><rect x="18" y="8" width="4" height="10" rx="1.5"/></svg>
+          </span>
+          <h3>Made for any screen</h3>
+          <p>Keyboard on a laptop, touch on a phone or tablet. Every game fits the screen you have right now.</p>
+        </article>
+        <article class="feature-card-info accent-cyan">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 7.7 8 9 4.6-1.3 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <h3>Your scores stay yours</h3>
+          <p>For the 40 original games, high scores and favorites live in your browser only — no tracking, no sign-in, no server keeping tabs.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-word">Offgrid<sup>Arcade</sup></span>
+        <p>40 original offline browser games (including Voxel Craft 3D) plus the bundled EaglercraftX 1.8.8 offline client (third-party, attributed). No installs, no sign-up, no nonsense.</p>
+      </div>
+      <div class="footer-meta">
+        <span>Built for quick breaks.</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="player" id="player" hidden aria-hidden="true">
+    <div class="player-backdrop" data-close-player></div>
+    <section class="player-panel" id="player-panel" role="dialog" aria-modal="true" aria-labelledby="player-title">
+      <header class="player-bar">
+        <button class="icon-btn" id="player-back" type="button" aria-label="Back to library">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+        </button>
+        <div class="player-title-wrap">
+          <span class="player-cat" id="player-cat">Arcade</span>
+          <h2 class="player-title" id="player-title">Game</h2>
+        </div>
+        <div class="player-actions">
+          <button class="icon-btn fav-btn-player" id="player-fav" type="button" aria-label="Add to favorites" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1L12 21l7.7-7.6 1.1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+          </button>
+          <button class="pill-btn" id="player-restart" type="button">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+            <span>Restart</span>
+          </button>
+          <button class="icon-btn" id="player-fullscreen" type="button" aria-label="Enter fullscreen">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H3v5"/><path d="M3 3l6 6"/><path d="M16 3h5v5"/><path d="m21 3-6 6"/><path d="M8 21H3v-5"/><path d="m3 21 6-6"/><path d="M16 21h5v-5"/><path d="m21 21-6-6"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="player-stage-wrap">
+        <div class="player-stage" id="player-stage"></div>
+      </div>
+
+      <footer class="player-foot">
+        <div class="player-hint">
+          <span class="hint-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M6 10h4M8 8v4M15 10h.01M18 13h.01"/></svg>
+          </span>
+          <span id="player-controls">Controls</span>
+        </div>
+        <div class="player-best">
+          <span id="player-best-label">Best</span>
+          <strong id="player-best">—</strong>
+        </div>
+      </footer>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/core.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/games.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

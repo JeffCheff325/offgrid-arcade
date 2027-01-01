@@ -1,0 +1,25 @@
+EaglercraftX 1.8.8 offline client — third-party notice
+======================================================
+
+File: eaglercraft-1.8.8.html
+Bytes: 34880258
+SHA-256: 8D7B926F5488BABA6BC0A02E02266C2F6C766A343C2A3425C1689A071A6B943C
+
+Source: official Eaglercraft offline download listed at https://eaglercraft.com/downloads
+Download URL: https://cdn.eaglercraft.net/objects/dl/1.8.8/eaglercraft1-8-62da5f39.zip
+Archive entry: eaglercraft1-8.html (the single self-contained offline HTML file inside the zip)
+Source/compile project referenced by the file header: https://gitlab.com/lax1dude/eaglercraftx-1.8/
+
+Bundled client header (verbatim) states: "This file is from 10/17/2026, there is no
+official eagler download link anymore...". Its launch options include a relay at
+wss://relay.eaglercraft.net/ and reference live.eaglercraft.org, lax1dude.net and an
+IPFS URL; these belong to the third-party client and are not Offgrid Arcade endpoints.
+
+This file is bundled verbatim and unmodified from the official offline download so
+Offgrid Arcade visitors can run the real EaglercraftX 1.8.8 client from this site
+even when eaglercraft.com is blocked on their network. It is not original Offgrid
+Arcade code and Offgrid Arcade is not affiliated with Eaglercraft, Mojang or
+Microsoft. Eaglercraft and its bundled components remain the property of their
+respective authors under their own terms; see https://eaglercraft.com/ for credits
+and legal information. Voxel Craft 3D remains our original offline block sandbox
+fallback.
